@@ -1,0 +1,67 @@
+	
+2024-03-20 19:10:32
+2024-03-18
+RMAX	Re/max Holdings, Inc.	Peterson Adam K	10%	P - Purchase	$7.64	+54,000	3,037,843	+2%	+$412,560				
+2024-03-19 17:21:53
+2024-03-15
+AX	Axos Financial, Inc.	Wardell-Smith Sara	Dir	P - Purchase	$49.75	+5,000	5,000	New	+$248,750				
+2024-03-19 16:28:56
+2024-03-15
+AAP	Advance Auto Parts Inc	Windom Brent	Dir	P - Purchase	$80.57	+2,683	2,683	New	+$216,173				
+2024-03-19 16:19:39
+2024-03-18
+CYT	Cyteir Therapeutics, Inc.	Leonard Braden Michael	10%	P - Purchase	$3.01	+113,777	3,818,464	+3%	+$342,469				
+2024-03-19 16:17:31
+2024-03-15
+CORZ	Core Scientific, Inc./Tx	Patten Jarrod M	Dir	P - Purchase	$3.32	+100,000	100,000	New	+$332,220				
+2024-03-19 16:17:15
+2024-03-15
+CORZ	Core Scientific, Inc./Tx	Becker Todd A	Dir	P - Purchase	$3.16	+130,000	134,250	>999%	+$410,163				
+2024-03-19 08:48:23
+2024-03-15
+NRDY	Nerdy Inc.	Cohn Charles K.	CEO, 10%	P - Purchase	$2.99	+75,000	20,635,285	0%	+$224,250				
+2024-03-18 21:01:25
+2024-03-15
+ASLE	Aersale Corp	Finazzo Nicolas	See Remarks	P - Purchase	$7.52	+35,277	4,444,204	+1%	+$265,361				
+M	
+2024-03-18 20:57:59
+2024-03-14
+PAYS	Paysign, Inc.	Topline Capital Management, LLC	See Explanation in Footnotes	P - Purchase	$2.96	+112,725	6,160,742	+2%	+$333,465				
+M	
+2024-03-18 20:51:50
+2024-03-14
+PAYS	Paysign, Inc.	Topline Capital Partners, LP	10%	P - Purchase	$2.96	+112,725	6,160,742	+2%	+$333,465				
+D	
+2024-03-18 19:45:25
+2024-03-15
+CORZ	Core Scientific, Inc./Tx	Rozov Yadin	Dir	P - Purchase	$3.07	+80,000	80,000	New	+$245,968				
+2024-03-18 18:00:06
+2024-03-18
+KNTK	Kinetik Holdings Inc.	Welch Jamie	See Remarks	P - Purchase	$33.75	+14,814	3,601,584	0%	+$499,973				
+2024-03-18 17:34:02
+2024-03-15
+FNA	Paragon 28, Inc.	Dacosta Albert	see remarks, 10%	P - Purchase	$9.12	+28,000	11,007,446	0%	+$255,226				
+2024-03-18 17:27:36
+2024-03-14
+ALHC	Alignment Healthcare, Inc.	Kao John E	CEO	P - Purchase	$4.82	+103,000	5,468,353	+2%	+$496,779				
+2024-03-18 17:25:26
+2024-03-15
+DTC	Solo Brands, Inc.	Metz Christopher T	Pres, CEO	P - Purchase	$2.27	+100,000	100,000	New	+$226,560				
+M	
+2024-03-18 17:16:19
+2024-03-14
+VICI	Vici Properties Inc.	Abrahamson James R	Dir	P - Purchase	$28.81	+10,000	153,742	+7%	+$288,080				
+2024-03-18 16:45:08
+2024-03-18
+OPK	Opko Health, Inc.	Frost Phillip Md Et Al	CEO, COB, 10%	P - Purchase	$0.87	+500,000	244,164,353	0%	+$437,100				
+A	
+2024-03-18 16:30:42
+2023-12-14
+HRTG	Heritage Insurance Holdings, Inc.	Whiting Paul L	Dir	P - Purchase	$7.34	+40,871	50,533	+423%	+$299,993				
+M	
+2024-03-18 16:07:20
+2024-03-14
+HLLY	Holley Inc.	Clempson Graham	Dir	P - Purchase	$4.20	+100,000	104,775	>999%	+$420,101				
+2024-03-18 16:05:30
+2024-03-14
+GOGO	Gogo Inc.	Townsend Charles C	Dir	P - Purchase	$9.03	+28,857	3,860,932	+1%	+$260,613	
